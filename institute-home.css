@@ -57,3 +57,33 @@ html[data-theme=dark] body.institute-home{--bg:#101c26;--surface:#192b38;--ink:#
 .institute-home .card-grid .card.link-card[href^="https://via.academy/"] .card-link,.institute-home .card-grid .card.link-card[href="https://avrk.onrender.com/"] .card-link{color:var(--initiative-accent)}
 .institute-home .card-grid .card.link-card[href^="https://via.academy/"]:hover,.institute-home .card-grid .card.link-card[href="https://avrk.onrender.com/"]:hover,.institute-home .card-grid .card.link-card[href^="https://via.academy/"]:focus-visible,.institute-home .card-grid .card.link-card[href="https://avrk.onrender.com/"]:focus-visible{box-shadow:inset 0 0 0 2px var(--initiative-accent);outline-color:var(--initiative-accent)}
 @media print{.institute-home .card-grid .card.link-card[href^="https://via.academy/"],.institute-home .card-grid .card.link-card[href="https://avrk.onrender.com/"]{background:#fff;color:#172a38}.institute-home .card-grid .card.link-card[href^="https://via.academy/"] :is(h3,p,.card-link),.institute-home .card-grid .card.link-card[href="https://avrk.onrender.com/"] :is(h3,p,.card-link){color:#172a38}}
+
+/* Adaptio remains a separate teacher-support environment. */
+.institute-home .adaptio-section{scroll-margin-top:110px}
+.institute-home .adaptio-panel{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);border:1px solid var(--line);border-top:5px solid #b69a63;background:var(--surface)}
+.institute-home .adaptio-intro{min-width:0;padding:clamp(24px,3vw,40px);background:#142b3a;color:#fff}
+.institute-home .adaptio-intro .adaptio-label{font:700 .875rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#e4c990;margin:0 0 16px}
+.institute-home .adaptio-intro h2{color:#fff;font-size:clamp(30px,3.1vw,44px);line-height:1.13;letter-spacing:-.03em;margin:0 0 20px;text-wrap:balance}
+.institute-home .adaptio-intro p{font-size:1rem;line-height:1.65;color:#d2dde1;margin:0 0 18px}
+.institute-home .adaptio-intro .adaptio-lead{font-size:1.125rem;color:#fff}
+.institute-home .adaptio-intro .actions{margin:24px 0 12px}
+.institute-home .adaptio-intro .btn{background:#e4c990;border-color:#e4c990;color:#132b3a;border-radius:0}
+.institute-home .adaptio-intro .btn:hover{background:#f1dbb2;border-color:#f1dbb2}
+.institute-home .adaptio-intro .adaptio-entry-note{font-size:.875rem;line-height:1.5;margin:0;color:#d2dde1}
+.institute-home .adaptio-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.institute-home .adaptio-features article{min-width:0;padding:clamp(21px,2.1vw,30px);border-left:1px solid var(--line)}
+.institute-home .adaptio-features article:nth-child(n+3){border-top:1px solid var(--line)}
+.institute-home .adaptio-features h3{font:400 clamp(23px,2.1vw,29px)/1.2 var(--serif);margin:0 0 14px;color:var(--ink)}
+.institute-home .adaptio-features p{font-size:1rem;line-height:1.6;margin:0;color:var(--muted)}
+.institute-home .adaptio-roles{border-bottom:1px solid var(--line);padding:19px 0;font-size:1rem}
+.institute-home .adaptio-roles summary{cursor:pointer;font-weight:600;line-height:1.5}
+.institute-home .adaptio-roles p{max-width:83ch;line-height:1.6;margin:14px 0 10px;color:var(--muted)}
+.institute-home .adaptio-roles a{font-size:.94rem;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.institute-home .adaptio-connections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:24px}
+.institute-home .adaptio-connections a{display:grid;gap:7px;min-width:0;padding:0 0 0 18px;border-left:3px solid var(--accent);text-decoration:none}
+.institute-home .adaptio-connections strong{font-size:1rem;line-height:1.5;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.institute-home .adaptio-connections span{font-size:1rem;line-height:1.5;color:var(--muted)}
+.institute-home .adaptio-connections a:hover strong{color:var(--accent)}
+@media(max-width:980px){.institute-home .adaptio-panel{grid-template-columns:1fr}.institute-home .adaptio-features article:nth-child(odd){border-left:0}}
+@media(max-width:560px){.institute-home .adaptio-features,.institute-home .adaptio-connections{grid-template-columns:1fr}.institute-home .adaptio-features article{border-left:0}.institute-home .adaptio-features article+article{border-top:1px solid var(--line)}.institute-home .adaptio-connections{gap:20px}}
+@media print{.institute-home .adaptio-intro{background:#fff;color:#172a38}.institute-home .adaptio-intro :is(h2,p,.adaptio-label,.adaptio-lead,.adaptio-entry-note){color:#172a38}.institute-home .adaptio-panel{break-inside:avoid}.institute-home .adaptio-connections{break-inside:avoid}}
