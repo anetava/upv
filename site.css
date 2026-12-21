@@ -54,3 +54,15 @@ html[data-theme=dark] .palette-professional{--accent:#c2cdf6;--soft:#29334f}
 html[data-theme=dark] .palette-digital{--accent:#a9dff5;--soft:#183c50}
 html[data-theme=dark] .palette-international{--accent:#e0bce9;--soft:#403049}
 html[data-theme=dark] .palette-corporate{--accent:#f3c2ab;--soft:#4b3027}
+
+/* UPV leadership and community — existing cards and theme tokens */
+.palette-community{--accent:#246a65;--soft:#dfefec}
+html[data-theme=dark] .palette-community{--accent:#a5e0d4;--soft:#223f3b}
+.leadership-grid{align-items:stretch}
+.leadership-grid .card{min-height:0;border-top:3px solid var(--accent)}
+.leadership-grid .leadership-primary{border-top-color:#b89a5f;background:var(--soft)}
+.leadership-primary .tag{font-weight:800}
+.leadership-grid .card h3{line-height:1.25;font-size:clamp(21px,2.1vw,28px)}
+.leadership-scope{font-weight:700;color:var(--ink)!important}
+.leadership-note{font-size:13px;color:var(--muted);margin:14px 0 0}
+#vedeni,#leadership{scroll-margin-top:110px}
