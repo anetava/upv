@@ -1,0 +1,50 @@
+
+/* UPV institutional home — a restrained editorial system. */
+body.institute-home{--bg:#f4f3ef;--surface:#fff;--ink:#172a38;--muted:#4e5e66;--line:#cbd1d1;--header:#fff;--accent:#71582d;--soft:#ecebe5;--cta-ink:#fff;--radius:0px;--serif:Georgia,"Times New Roman",serif}
+html[data-theme=dark] body.institute-home{--bg:#101c26;--surface:#192b38;--ink:#f4f1e9;--muted:#c0cbd0;--line:#405462;--header:#142431;--accent:#ddc18d;--soft:#202f3b;--cta-ink:#172a38;--focus:#f4dbae}
+.institute-home .site-header{border-bottom:1px solid var(--line);background:var(--header)}
+.institute-home .site-nav a{font-size:13px;font-weight:600;letter-spacing:.005em}
+.institute-home .wrap{width:min(1280px,100% - 96px)}
+.institute-home .institution-masthead{background:#142b3a;color:#fff;padding:56px 0 42px;border-bottom:5px solid #b69a63;position:relative}
+.institute-home .institution-masthead .wrap{position:relative}
+.institute-home .institution-masthead .institution-status{display:flex;align-items:center;gap:12px;margin:0 0 22px;font:700 12px/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:#e3c991}
+.institute-home .institution-status:before{content:"";width:31px;height:1px;background:#d3b87f;flex:none}
+.institute-home .institution-masthead h1{font-size:clamp(43px,6.45vw,88px);line-height:1.04;letter-spacing:-.043em;font-weight:400;max-width:none;color:#fff;margin:0 0 35px;text-wrap:balance}
+.institute-home .institution-masthead h1 span{display:block;color:#e4c990;font-size:.42em;letter-spacing:.01em;margin-top:8px}
+.institute-home .institution-intro{display:grid;grid-template-columns:1.5fr .8fr;gap:68px;padding-top:30px;border-top:1px solid #6b7b83;align-items:start}
+.institute-home .institution-intro h2{color:#fff;font-size:clamp(26px,3vw,42px);line-height:1.16;max-width:640px;margin:0 0 13px}
+.institute-home .institution-intro .lead{max-width:660px;color:#d2dde1;font-size:18px;line-height:1.6;margin:0 0 18px}
+.institute-home .institution-status-note{font-size:13px;color:#c9d4db;margin-top:18px;max-width:650px}
+.institute-home .institution-masthead .btn{border-color:#e4c990;background:#e4c990;color:#132b3a;border-radius:0}
+.institute-home .institution-masthead .btn.secondary{background:transparent;color:#f5f2e9;border-color:#78909a}
+.institute-home .institution-masthead .btn.secondary:hover{background:#294454}
+.institute-home .institution-menu{border-left:1px solid #6b7b83;padding-left:28px;display:grid;gap:0}
+.institute-home .institution-menu h2{color:#e4c990;font:700 12px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.institute-home .institution-menu a{display:flex;justify-content:space-between;align-items:center;gap:14px;color:#fff;text-decoration:none;padding:15px 0;border-bottom:1px solid #536a79;font:400 clamp(18px,2vw,24px)/1.3 var(--serif)}
+.institute-home .institution-menu a:hover{color:#e4c990}.institute-home .institution-menu a span{color:#e4c990;font:18px var(--sans)}
+.institute-home .page-section{padding:60px 0;border-top:1px solid var(--line)}
+.institute-home .section-title{max-width:940px;margin-bottom:28px}
+.institute-home .section-title h2{font-size:clamp(32px,3.8vw,48px);letter-spacing:-.03em}
+.institute-home .section-title p{font-size:17px}
+.institute-home .card-grid{gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.institute-home .card-grid .card{min-height:0;padding:27px 30px;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink);box-shadow:none}
+.institute-home .card-grid .card h3{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+.institute-home .card-grid .card p{color:var(--muted)}
+.institute-home .card-grid .card .tag,.institute-home .card-grid .card .card-link{color:var(--accent)}
+.institute-home .card-grid .card .tag{font-size:12px;line-height:1.5}
+.institute-home .card-grid .card .card-link{text-decoration:underline;text-underline-offset:4px}
+.institute-home .card-grid .link-card:hover,.institute-home .card-grid .card:focus-within{transform:none;box-shadow:inset 0 0 0 2px var(--accent)}
+.institute-home #publikace,.institute-home #publications{background:var(--soft)}
+.institute-home #publikace .card h3,.institute-home #publications .card h3{font-size:clamp(22px,2vw,27px);line-height:1.28}
+.institute-home #publikace .card-grid,.institute-home #publications .card-grid{margin-bottom:20px}
+.institute-home .leadership-section .card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.institute-home .leadership-section .card{border-top:3px solid var(--accent)}
+.institute-home .leadership-section .card .tag{font-size:11px}
+.institute-home .leadership-section .card h3{font-size:clamp(22px,2.2vw,28px)}
+.institute-home .leadership-section .card.leadership-primary{background:var(--soft)}
+.institute-home .callout{border-radius:0}
+.institute-home .site-footer{background:var(--header)}
+@media(max-width:1120px){.institute-home .wrap{width:calc(100% - 64px)}.institute-home .institution-intro{gap:36px}}
+@media(max-width:760px){.institute-home .wrap{width:calc(100% - 36px)}.institute-home .institution-masthead{padding:35px 0 28px}.institute-home .institution-masthead h1{font-size:clamp(40px,8.7vw,64px);margin-bottom:25px}.institute-home .institution-intro{grid-template-columns:1fr;gap:25px;padding-top:23px}.institute-home .institution-menu{border-left:0;padding-left:0;border-top:1px solid #6b7b83;padding-top:19px}.institute-home .page-section{padding:36px 0}.institute-home .card-grid .card{padding:20px}.institute-home .leadership-section .card-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.institute-home .card-grid{grid-template-columns:1fr}.institute-home .institution-masthead h1{font-size:clamp(36px,10.4vw,48px);overflow-wrap:normal}.institute-home .institution-masthead .institution-status{font-size:11px;letter-spacing:.08em}.institute-home .institution-intro .lead{font-size:16px}}
+@media print{.institute-home .institution-masthead{background:#fff;color:#172a38;border-color:#71582d}.institute-home .institution-masthead h1,.institute-home .institution-masthead h2,.institute-home .institution-masthead .lead,.institute-home .institution-status-note,.institute-home .institution-masthead .institution-menu a{color:#172a38}.institute-home .institution-menu{display:none}.institute-home .institution-intro{display:block}}
